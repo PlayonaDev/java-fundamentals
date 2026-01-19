@@ -16,7 +16,7 @@ public class Main {
         System.out.println("Digite sua idade:");
         var age = scanner.nextInt();
 
-        String status = age >= 18 ? "Parabéns!! Sua participação com time será essencial!\nSeu uuid: \n" + uuid.toString() + "\n" : "Aguarde completar a maior idade e tente novamente \n";
+        String status = age > 17 ? "Parabéns!! Sua participação com time será essencial!\nSeu uuid: \n" + uuid.toString() + "\n" : "Aguarde completar a maior idade e tente novamente \n";
         System.out.printf(status + "Olá: %s Idade: %s \n", name, age);
     }
 }
